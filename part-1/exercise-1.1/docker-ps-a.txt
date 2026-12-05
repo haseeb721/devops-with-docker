@@ -1,0 +1,4 @@
+CONTAINER ID   IMAGE     COMMAND                  CREATED                  STATUS                              PORTS     NAMES
+5f100c871adb   nginx     "/docker-entrypoint.…"   Less than a second ago   Up Less than a second               80/tcp    ex11-c
+c897ddec6f12   nginx     "/docker-entrypoint.…"   1 second ago             Exited (0) Less than a second ago             ex11-b
+39ec67b0f8e0   nginx     "/docker-entrypoint.…"   1 second ago             Exited (0) Less than a second ago             ex11-a

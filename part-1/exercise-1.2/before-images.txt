@@ -1,0 +1,59 @@
+IMAGE                                                                                                       ID             DISK USAGE   CONTENT SIZE   EXTRA
+alpine:3.24                                                                                                 f59abe656b69         13MB         3.94MB        
+aquasec/trivy:0.76.2                                                                                        8f6bb947dbc5        264MB         64.3MB        
+curlimages/curl:latest                                                                                      3fb7e13e5d17       35.9MB         10.9MB        
+ghcr.io/k3d-io/k3d-proxy:5.9.0                                                                              7be40abfeb6a        106MB         28.9MB   U    
+ghcr.io/k3d-io/k3d-tools:5.9.0                                                                              c57abce697e6         35MB         11.2MB        
+ghcr.io/project-osrm/osrm-backend@sha256:e1929ae2818226284d7ef007329098a30851c11528ab3712bc9c8d68da78278b   e1929ae28182        391MB          128MB        
+hsb-sulaalah-claims:01ae682f2104c3cd8d682ad53e9e2c6b08ba8091                                                da3e1b2f9966        244MB         62.6MB        
+hsb-sulaalah-claims:0a56961417522081e0cebfc9ba4f30ffc75c9808                                                62b685667f57        199MB         54.1MB        
+hsb-sulaalah-claims:0af867771dd526e15f46bc809bfff440974083a6                                                7ac8efed9385        199MB         54.1MB        
+hsb-sulaalah-claims:0cbad51a4ec1a42fddcffba0dc64bbc8b8c2ea3b                                                24cf5c970de1        244MB         62.6MB        
+hsb-sulaalah-claims:153c6874ee1589d46e528345a6d5c50492e5bba3                                                c347bb5b9087        199MB         54.1MB        
+hsb-sulaalah-claims:481aa6c8cc0250821c328fc4439dd9e4c2749600                                                99549227657b        200MB         54.3MB        
+hsb-sulaalah-claims:7eb56c9c48d7816dd1c11c1af70c35f74ac8aa4d                                                d7264ee6a550        199MB         54.1MB        
+hsb-sulaalah-claims:a10361f80c9e741ebf0dc5be6c67225a25a1d418                                                0ec9493c9a22        199MB         54.1MB        
+hsb-sulaalah-claims:b41d35028c9cabe669d4e1c280055dba702cca99                                                68f106fa40e5        245MB           63MB        
+hsb-sulaalah-claims:b68696f2901d3a1482e246bcf01ddd8d4544b928                                                be8fb3c28e18        244MB         62.6MB        
+hsb-sulaalah-claims:bc6497072b88b0ad5a76709a6bacc186db273257                                                24b905419bd1        199MB         54.1MB        
+hsb-sulaalah-claims:c5a0095698d37a88ab21255d3b4de45a61615f9a                                                706da17df8f7        200MB         54.3MB        
+hsb-sulaalah-claims:c7e0535d1521c0b152d5e4cd9c0ecc63573cf3cb                                                875076742039        244MB         62.6MB        
+hsb-sulaalah-claims:e58635d654276199c54cbad03f54e898bd337413                                                4473d19d6b1b        200MB         54.3MB   U    
+hsb-sulaalah-uat:0cbad51a4ec1a42fddcffba0dc64bbc8b8c2ea3b                                                   7914b6977727         91MB         25.8MB        
+hsb-sulaalah-uat:39eacb7efdf8f851953e75764f4b0466eb139f4c                                                   25ab9d4727c4         91MB         25.8MB        
+hsb-sulaalah-uat:78621c9af5f2af193d2edf3e8e44e1a92dc56121                                                   f9275436cd31         17MB         4.98MB        
+hsb-sulaalah-uat:b41d35028c9cabe669d4e1c280055dba702cca99                                                   361b133b6812         91MB         25.8MB        
+hsb-sulaalah-uat:bc6497072b88b0ad5a76709a6bacc186db273257                                                   b35ff65bedcc         17MB         4.98MB   U    
+k3d-registry.localhost:5000/broadcaster:4.6                                                                 ab3e10e8c58c        176MB         43.1MB        
+k3d-registry.localhost:5000/dummysite-controller:5.1                                                        40a37f48786f        177MB         43.3MB        
+k3d-registry.localhost:5000/greeter:5.3                                                                     8186cbfc2bc7        177MB         43.3MB        
+k3d-registry.localhost:5000/log-output:1.1                                                                  0b70c8053b4e        176MB         43.1MB        
+k3d-registry.localhost:5000/log-output:2.1                                                                  2c60ed466c96        176MB         43.1MB        
+k3d-registry.localhost:5000/log-output:4.1                                                                  f42f9331191f        176MB         43.1MB        
+k3d-registry.localhost:5000/log-output:5.3                                                                  4ecc6c2e236c        176MB         43.1MB        
+k3d-registry.localhost:5000/pingpong:1.9                                                                    c93fe3d4ed64        176MB         43.1MB        
+k3d-registry.localhost:5000/pingpong:2.1                                                                    1794e302c7d7        176MB         43.1MB        
+k3d-registry.localhost:5000/pingpong:2.7                                                                    fcd04878d653        201MB         49.7MB        
+k3d-registry.localhost:5000/pingpong:4.1                                                                    41ba1d926fb5        201MB         49.7MB        
+k3d-registry.localhost:5000/pingpong:4.4                                                                    c2dbd75cf386        201MB         49.7MB        
+k3d-registry.localhost:5000/pingpong:4.4b                                                                   1f17458a12f5        201MB         49.7MB        
+k3d-registry.localhost:5000/todo-backend:2.2                                                                eb5d4b244e42        176MB         43.1MB        
+k3d-registry.localhost:5000/todo-backend:2.8                                                                22a79c7e6d8b        201MB         49.7MB        
+k3d-registry.localhost:5000/todo-backend:4.1                                                                a0560497d5f4        201MB         49.7MB        
+k3d-registry.localhost:5000/todo-backend:4.5                                                                cf063fa519f4        201MB         49.7MB        
+k3d-registry.localhost:5000/todo-backend:4.6                                                                9f96d8bef6cf        201MB         49.7MB        
+k3d-registry.localhost:5000/todo:1.2                                                                        d92acb6eae2f        176MB         43.1MB        
+k3d-registry.localhost:5000/todo:2.2                                                                        9f5caec8ff1e        176MB         43.1MB        
+k3d-registry.localhost:5000/todo:4.1                                                                        1030b9a538ae        176MB         43.1MB        
+k3d-registry.localhost:5000/todo:4.5                                                                        559df5739e55        176MB         43.1MB        
+nginx:latest                                                                                                6a3df739b631        243MB         66.8MB   U    
+nginxinc/nginx-unprivileged:stable-alpine                                                                   f5116ed4606f       90.1MB         25.6MB        
+node:24-alpine                                                                                              116b800c3754        244MB         62.9MB        
+osrm-backend:v6.0.0-patched                                                                                 69dd15f75225        115MB         29.3MB   U    
+postgres:18-alpine                                                                                          0115267ab5a5        434MB          121MB        
+python:3.13-slim                                                                                            168d3a5d10f2        178MB         45.3MB        
+rancher/k3s:v1.35.5-k3s1                                                                                    2074403abe1b        337MB         84.6MB   U    
+registry:2                                                                                                  a3d8aaa63ed8       37.4MB         10.3MB   U    
+tms-backend:latest                                                                                          a42dd846efb7        345MB         80.4MB        
+tms-db:latest                                                                                               e4e57453e497        665MB          167MB   U    
+tms-web:latest                                                                                              3d2c4bd33c1a        136MB         37.9MB   U    

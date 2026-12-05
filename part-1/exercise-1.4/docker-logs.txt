@@ -1,0 +1,359 @@
+Input website:
+Searching..
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    169 100    169   0      0    518      0                              0100    169 100    169   0      0    518      0                              0100    169 100    169   0      0    518      0                              0
+<html>
+<head><title>301 Moved Permanently</title></head>
+<body>
+<center><h1>301 Moved Permanently</h1></center>
+<hr><center>nginx/1.24.0</center>
+</body>
+</html>
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
+curl: (3) URL rejected: No host part in the URL
+Input website:
+Searching..
